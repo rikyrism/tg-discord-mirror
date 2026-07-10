@@ -46,7 +46,7 @@ def send_to_discord_embed(webhook_url, description, reply_text=None, file_path=N
             "color": EMBED_COLOR,
             "timestamp": now_iso,
             "footer": {
-                "text": f"Telegram Mirror • {channel_name}"
+                "text": "Telegram Mirror"
             },
         }
 
