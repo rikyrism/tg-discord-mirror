@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+*.session
+*.session-journal
+tmp/
+session/
+.DS_Store
+*.swp
+config.json

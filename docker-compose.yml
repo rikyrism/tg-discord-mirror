@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  mirror-bot:
+    build: .
+    container_name: tg-discord-mirror
+    restart: unless-stopped
+    volumes:
+      - ./session:/app/session
+    stdin_open: true
+    tty: true
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"

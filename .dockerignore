@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+# File sesi Telethon (dikelola lewat volume Docker)
+*.session
+*.session-journal
+
+# Folder media sementara
+tmp/
+
+# File git
+.git/
+.gitignore
+
+# Editor
+.DS_Store
+*.swp

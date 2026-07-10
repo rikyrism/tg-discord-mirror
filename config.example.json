@@ -1,0 +1,12 @@
+{
+  "telegram_api_id": 0,
+  "telegram_api_hash": "your_api_hash_here",
+  "telegram_phone": "+628xxxxxxxxxx",
+  "source_channels": [
+    "channel_username_here"
+  ],
+  "discord_webhook_url": "https://discord.com/api/webhooks/YOUR_WEBHOOK_URL",
+  "bot_username": "Mirror Bot",
+  "forward_media": true,
+  "forward_text": true
+}
